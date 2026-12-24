@@ -6,6 +6,12 @@ Made by [xfelinnee](https://github.com/xfelinnee).
 
 ![A coached game after a blunder](docs/screenshot.png)
 
+## Download
+
+Get `Chess-Practice.exe` from the [latest release](https://github.com/xfelinnee/Chess-Practice-Rust/releases/latest) and double-click it. It is one file with nothing to install. It needs 64-bit Windows 10 or 11.
+
+The first time you open it, Windows may say "Windows protected your PC". That happens because the program isn't signed. If you downloaded it from this page and want to run it, click **More info**, then **Run anyway**. You can also build it yourself with the steps below.
+
 ## Features
 
 - **Play**: bots at 200, 500, 1000, 1500, 2000, 2200 and 2500.
@@ -18,7 +24,7 @@ Made by [xfelinnee](https://github.com/xfelinnee).
 
 Keys: left/right arrows step through moves, F flips the board. An unfinished game is saved and picks up where you left it.
 
-## Build and run
+## Build it yourself
 
 You need [Rust](https://rustup.rs) and the Visual Studio C++ Build Tools.
 
@@ -62,3 +68,4 @@ Cargo can't unpack some libraries on exFAT, because exFAT can't store file dates
 
 - Puzzles: [Lichess puzzle database](https://database.lichess.org/#puzzles), public domain (CC0)
 - Window and buttons: [egui](https://github.com/emilk/egui)
+- All libraries and their licenses: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt)
