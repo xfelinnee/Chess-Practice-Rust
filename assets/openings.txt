@@ -1,0 +1,619 @@
+# Opening lessons, read by src/repertoire.rs.
+#
+# @ id | name | w*P | hook                       starts an opening: side, "*" for a starter pick, piece for its icon
+# about: / plan: / honest:                      what it is, what to do off script, when it stops working
+# > id | title | how common (3, 2, 1)           starts a line
+# after: e4 e5 Qh5                              moves already taught by an earlier line
+# e4 :: text                                    your move: why to play it. Their move: what they are up to
+# = text                                        what you end up with
+
+@ vienna | Vienna Gambit | w*P | Offer a pawn, then chase their knight home
+about: You play f4 early. If they take the pawn, you push e5 and their only developed piece has to run back to where it started, or gets taken for free.
+plan: Get your knight to f3, push d4, and bring the bishop out to c4. Castle short and the open f-file becomes your attack. If their knight is on f6, always check whether e5 kicks it.
+honest: This one stays good well past beginner level. The right answer for Black is ...d5 on move 3, and even then you get an equal, active game.
+
+> main | They take the pawn | 3
+e4 :: Take the center.
+e5 :: The usual reply.
+Nc3 :: Protect e4 first. That is what makes the next move work.
+Nf6 :: The most natural developing move, and just what you want.
+f4 :: Offer the pawn. Most people take it without thinking.
+exf4 :: They take it. Now your e-pawn is free to run.
+e5 :: Kick the knight. It has almost nowhere to go.
+Ng8 :: The best square, and it's where it started. They have made no progress at all.
+Nf3 :: Develop and stop Qh4+, their one annoying check.
+d6 :: They try to break up your center.
+d4 :: Support it. Your bishop on c1 now attacks f4 as well.
+= You are ahead in development, and the f4 pawn is there to be won back. Bring the bishop to c4, castle, and attack down the f-file.
+
+> hang | They hang the knight | 3
+after: e4 e5 Nc3 Nf6 f4 exf4 e5
+Ng4 :: This happens all the time. They forget that your queen sees g4.
+Qxg4 :: Free knight.
+= You are a knight up after five moves. Look at every knight move they make here: g4 and h5 lose it to your queen, d5 and e4 lose it to your knight.
+
+> nd5 | They put the knight on d5 | 2
+after: e4 e5 Nc3 Nf6 f4 exf4 e5
+Nd5 :: It looks active, but your knight attacks it.
+Nxd5 :: Take it.
+Qh4+ :: Their only trick: a check that hopes you panic.
+Ke2 :: Step up. It looks odd, but it's safe, and you threaten Nxc7+.
+= You are a knight up. If they check with f3, take it with your king. Then develop, tuck the king away and trade pieces.
+
+> qe7 | They pin your pawn with Qe7 | 2
+after: e4 e5 Nc3 Nf6 f4 exf4
+# taught again from the push so the idea sticks
+e5 :: Kick the knight.
+Qe7 :: A cute defense: the e5 pawn is pinned to your king, so the knight isn't really attacked yet.
+Qe2 :: Unpin it. Now the knight is attacked again.
+Ng8 :: Back home it goes.
+Nf3 :: Develop and protect e5. Nd5 is coming next, hitting the queen and c7.
+= Their queen blocks their own bishop and your knight is about to land on d5. You are far ahead.
+
+> d5 | They hit back with d5 | 2
+after: e4 e5 Nc3 Nf6 f4
+d5 :: The best answer. They strike in the center and don't take your pawn.
+fxe5 :: Take, and attack the knight.
+Nxe4 :: They jump in.
+Nf3 :: Stop Qh4+ and develop. Don't rush.
+Be7 :: They develop.
+d3 :: Kick their strong knight.
+Nxc3 :: They trade it.
+bxc3 :: Take toward the center.
+O-O :: They castle.
+d4 :: Now your e5 pawn is protected and keeps their pieces out of f6.
+= An equal and active game. Castle, then use the open f-file. This is as bad as the Vienna gets, and it isn't bad.
+
+> nc6mid | They protect with Nc6 | 3
+after: e4 e5 Nc3 Nf6 f4
+Nc6 :: Looks sensible, but both knights are about to be kicked around.
+fxe5 :: Take the pawn.
+Nxe5 :: They take back.
+d4 :: Kick the first knight.
+Ng6 :: It moves.
+e5 :: Kick the second one.
+Ng8 :: Back to the start.
+Nf3 :: Develop with a huge center.
+= You own the whole center and they have one piece out. Bring out both bishops, castle, and attack f7.
+
+> d6 | They play safe with d6 | 2
+after: e4 e5 Nc3 Nf6 f4
+d6 :: Solid, but it blocks in their own bishop.
+Nf3 :: Develop and add pressure on e5.
+Nc6 :: They protect it again.
+Bb5 :: Pin the knight that protects e5.
+Bd7 :: They break the pin.
+d3 :: Support e4 and open your other bishop. Castling comes next.
+= A comfortable game with more space. Castle short, and the f-file is where you attack.
+
+> qg4 | They play Nc6 first | 3
+after: e4 e5 Nc3
+Nc6 :: Without a knight on f6 there is nothing to kick, so you switch plans.
+Bc4 :: Aim at f7.
+Bc5 :: They copy you. This is where it gets fun.
+Qg4 :: Attack g7. There is no comfortable way to protect it.
+Qf6 :: The natural defense, and it threatens your f2. But the queen has left c7 behind.
+Nd5 :: Ignore the threat. You hit the queen and the c7 pawn.
+Qxf2+ :: They take with check, feeling great.
+Kd1 :: Step aside. Now g7 and c7 are both hanging.
+= They can't cover both. Qxg7 takes the corner rook next, and Nxc7+ forks the king and the other rook. If they play Kf8 to hold g7, play Nh3 and hit their queen.
+
+> qg4g6 | They block Qg4 with g6 | 2
+after: e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4
+g6 :: The better defense.
+Qf3 :: Now you threaten mate on f7.
+Nf6 :: They block it.
+Nge2 :: Develop and protect everything. The dark squares around their king are weak now.
+= Nobody is winning yet, but their kingside has holes. Play d3, then Bg5 to pin the knight, and castle.
+
+> bc5 | They bring the bishop out first | 2
+after: e4 e5 Nc3
+Bc5 :: They stop you from castling quickly after f4.
+Nf3 :: Attack e5.
+Nc6 :: They protect it. Now there is a neat trick.
+Nxe5 :: Take it anyway.
+Nxe5 :: They take your knight.
+d4 :: A pawn fork. You get the piece right back.
+Bd6 :: They save what they can.
+dxe5 :: Take the knight.
+Bxe5 :: They take back.
+Bd3 :: Develop, protect e4, and get ready for f4 to kick the bishop.
+= Material is equal, and you have the better center. Castle and push f4.
+
+@ liver | Fried Liver Attack | wN | Blow open the king with a knight sacrifice on f7
+about: You aim a bishop and a knight at f7, the square only the king protects. Most beginners don't see it coming until the knight lands.
+plan: Keep it simple: bishop to c4, knight to f3, castle, then push d4 to open the center. Always look at f7 before you move. If two of your pieces can hit it, start counting.
+honest: Works very well at low ratings. Better players answer with ...Na5 on move 5, and then you simply have a normal game with an extra pawn.
+
+> main | They fall for it | 3
+e4 :: Take the center and open the way for your bishop.
+e5 :: The most common reply at every beginner level.
+Nf3 :: Attack the e5 pawn right away.
+Nc6 :: They protect it.
+Bc4 :: Now the bishop stares at f7, the weakest square in Black's camp.
+Nf6 :: A natural move, and the one you are hoping for. It attacks your e4 pawn but leaves g5 open for your knight.
+Ng5 :: Two pieces now hit f7. The threat is Nxf7, forking the queen and the rook.
+d5 :: The only good way to block the bishop.
+exd5 :: Take the pawn. The bishop will be looking at f7 again soon.
+Nxd5 :: The mistake almost everyone makes. Taking back looks automatic.
+Nxf7 :: Here it is. The knight forks the queen and the rook, so the king has to take it.
+Kxf7 :: They have to take, or they lose the queen or the rook.
+Qf3+ :: Check, and the queen also attacks the knight on d5. The king must step out to keep it protected.
+Ke6 :: The only move that keeps the knight.
+Nc3 :: Pile on the pinned knight. It can't move without exposing the king to your bishop.
+Ne7 :: They add a protector.
+d4 :: Open the center while the king is stuck in it. Next come Bg5, castling long, and a rook to the e-file.
+= You gave up a knight for a pawn, and their king is stranded in the middle. Every open line is an attack. Bring all your pieces and don't trade queens.
+
+> kg8 | They run home with the king | 2
+after: e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5 Nxf7 Kxf7 Qf3+
+Kg8 :: It looks safer, but it loses on the spot.
+Bxd5+ :: The knight is gone and it's check again.
+Qxd5 :: The queen is the only thing that can stop mate for a moment.
+Qxd5+ :: Win the queen, with check.
+Be6 :: The last block.
+Qxe6# :: And that is checkmate.
+= Checkmate in 10 moves. The king on g8 is boxed in by its own rook and pawns.
+
+> h6 | They kick the knight too late | 3
+after: e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5
+h6 :: They try to chase the knight and miss the threat.
+Nxf7 :: Go ahead. The knight attacks the queen and the rook, and your bishop protects it from the king.
+Qe7 :: The queen steps away.
+Nxh8 :: Take the rook.
+= You are a rook and a pawn up. The knight in the corner may get trapped, and you are still well ahead if it does. Develop, castle and trade pieces.
+
+> bc5 | They ignore it and attack f2 | 1
+after: e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5
+Bc5 :: The Traxler, a trap of their own. If you play Nxf7 they answer Bxf2+ with a wild attack.
+Bxf7+ :: Take with the bishop, not the knight. You win a pawn and the king can't castle any more.
+Ke7 :: The king steps up and attacks nothing important.
+Bb3 :: Step back to safety. You are a pawn up and their king is misplaced.
+= You won a pawn, their king is stuck in the center, and their trap is gone. Castle quickly.
+
+> na5 | They know the right answer | 2
+after: e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5
+Na5 :: The best reply. They attack your bishop and don't take the pawn.
+Bb5+ :: Give check first so you keep your extra pawn.
+c6 :: They block and offer another pawn.
+dxc6 :: Take it.
+bxc6 :: They take back and hit your bishop again.
+Bd3 :: It looks odd in front of your pawn, but it stops e4 and gives your knight a square to land on.
+h6 :: They kick the knight.
+Ne4 :: Right into the center, thanks to that bishop.
+= No knockout this time, but you are a pawn up and your pieces are fine. Castle, and use the extra pawn later.
+
+> bishop | They copy you with Bc5 | 3
+after: e4 e5 Nf3 Nc6 Bc4
+Bc5 :: Their queen now guards g5, so Ng5 just loses the knight. You need plan B.
+c3 :: Get ready to push d4 and take over the center.
+Nf6 :: They develop and attack e4.
+d4 :: Hit the bishop and the center at the same time.
+exd4 :: They take.
+cxd4 :: Take back. You now own the center.
+Bb4+ :: They move the bishop with check.
+Bd2 :: Block it. Your center pawns stay strong.
+= You have two big center pawns and easy development. Castle next, then look for d5 or e5 to push their knights around.
+
+> h6early | They stop Ng5 with an early h6 | 3
+after: e4 e5 Nf3 Nc6 Bc4
+h6 :: Very common from people who have been hit by this before. It costs them a move, so open the game fast.
+d4 :: Punish the slow move by opening the center.
+exd4 :: They take.
+Nxd4 :: Take back with the knight.
+Nf6 :: They attack e4.
+Nc3 :: Protect the pawn and bring out another piece.
+= You are ahead in development. Castle, then a rook to e1. The bishop still looks at f7.
+
+> legal | They pin your knight | 2
+after: e4 e5 Nf3
+d6 :: They protect the pawn with another pawn.
+Bc4 :: Same bishop, same target.
+Bg4 :: They pin your knight to the queen. It looks annoying, but it's a trap waiting to happen.
+Nc3 :: Bring the second knight. Now the pin isn't real any more.
+h6 :: Any slow move like this falls into it.
+Nxe5 :: Yes, you are leaving your queen hanging. Let them take it.
+Bxd1 :: They grab the queen.
+Bxf7+ :: Check. The king has one square.
+Ke7 :: Forced.
+Nd5# :: Checkmate, with three minor pieces and no queen.
+= Legal's Mate. If they take your knight with dxe5 instead of taking the queen, play Qxg4 and you are a pawn up. One warning: don't try this if their knight is already on c6, because it can take on e5.
+
+> damiano | They protect with f6 | 2
+after: e4 e5 Nf3
+f6 :: A well known beginner mistake. It opens the diagonal to their king.
+Nxe5 :: Take the pawn. If they take the knight, the queen comes in.
+fxe5 :: They take it.
+Qh5+ :: Check, and e5 is about to fall as well.
+Ke7 :: If they block with g6 instead, Qxe5+ picks up the rook in the corner.
+Qxe5+ :: Take with check.
+Kf7 :: The only square.
+Bc4+ :: Another check. The king keeps running.
+d5 :: They give a pawn to get some air.
+Bxd5+ :: Take it with check.
+Kg6 :: The king goes for a walk.
+Qg3+ :: Keep checking. Don't give the king a moment to hide.
+Qg5 :: They block with the queen.
+Qxc7 :: Grab another pawn. Everything in their camp is loose.
+= You have four pawns for the knight and their king has nowhere to live. Keep attacking and bring more pieces.
+
+> shilling | They jump in with Nd4 | 1
+after: e4 e5 Nf3 Nc6 Bc4
+Nd4 :: This is a trap. If you grab the e5 pawn, Qg5 hits your knight and g2 and you can get mated.
+Nxd4 :: Just take the knight. Trap over.
+exd4 :: They take back and have doubled pawns.
+O-O :: Get the king safe. You are ahead in development.
+= You have an easy, better game. Play d3 or c3 and bring out the rest.
+
+@ scholar | Scholar's Mate | wQ | The four-move checkmate, and what to do when it fails
+about: Queen and bishop gang up on f7. It wins in four moves against people who have never seen it.
+plan: If the mate is gone, don't keep moving the queen around. Bring out your knights, castle, and play a normal game.
+honest: Great fun below about 600. After that most people block it with ...g6, and your queen has to waste time running. Learn the Fried Liver or the Vienna next.
+
+> main | The four-move mate | 3
+e4 :: Open the way for your queen and bishop.
+e5 :: The reply you want.
+Qh5 :: Attack the e5 pawn straight away.
+Nc6 :: They protect it and feel safe.
+Bc4 :: Now both pieces hit f7. The threat is mate.
+Nf6 :: They attack your queen and miss the threat.
+Qxf7# :: Checkmate. The bishop protects the queen, so the king can't take it.
+= Checkmate in four moves.
+
+> g6 | They block with g6, then slip | 3
+after: e4 e5 Qh5 Nc6 Bc4
+g6 :: They saw it. The queen is attacked.
+Qf3 :: Step back and threaten the same mate again.
+Nd4 :: They attack the queen a second time and forget about f7.
+Qxf7# :: Checkmate after all.
+= Always make the second threat. Plenty of people only stop the first one.
+
+> g6nf6 | They block it twice | 3
+after: e4 e5 Qh5 Nc6 Bc4 g6 Qf3
+Nf6 :: The right move. The mate is stopped.
+Ne2 :: Time to stop attacking and develop. This knight leaves the queen protected.
+Bg7 :: They develop too.
+d3 :: Open your other bishop.
+d6 :: Solid.
+Bg5 :: Pin the knight against their queen. If they get careless, Nd5 comes in later.
+= The game is level. You lost nothing by trying. Play Nc3 and castle.
+
+> rook | They kick the queen at once | 3
+after: e4 e5 Qh5
+g6 :: They attack your queen and forget the e5 pawn.
+Qxe5+ :: Take it with check. You attack the king and the corner rook together.
+Qe7 :: They block and hope to trade queens.
+Qxh8 :: Take the rook.
+Qxe4+ :: They get a pawn back with check.
+Ne2 :: Block with the knight. You are a rook up.
+= You are a whole rook ahead. Get your queen back out of the corner safely and trade pieces.
+
+> ke7 | They defend with the king | 1
+after: e4 e5 Qh5
+Ke7 :: It happens more than you would think.
+Qxe5# :: Checkmate in three moves.
+= The fastest win there is. The king's own pieces block every way out.
+
+> nf6 | They attack the queen first | 2
+after: e4 e5 Qh5
+Nf6 :: They develop with an attack but leave e5 loose.
+Qxe5+ :: Take the free pawn with check.
+Be7 :: They block.
+Nc3 :: Protect e4 and develop.
+O-O :: They castle.
+Be2 :: Keep it simple and get ready to castle. Your queen can come back to g3 or f4 when it's chased.
+= You are a pawn up, though they get to chase your queen a bit. Get castled and the pawn is yours to keep.
+
+> qf6 | They defend with Qf6 | 2
+after: e4 e5 Qh5 Nc6 Bc4
+Qf6 :: It stops the mate and eyes your f2.
+Nc3 :: Threaten Nd5, which would hit the queen and c7.
+Bc5 :: They go for a mate of their own on f2.
+Nf3 :: Block it while developing. Now Nd5 really is a threat, and your queen still eyes f7.
+= A good position for you. Play Nd5 as soon as it's safe, then castle.
+
+> qe7 | They defend with Qe7 | 2
+after: e4 e5 Qh5 Nc6 Bc4
+Qe7 :: A solid block. No mate today.
+Nc3 :: Threaten Nd5, hitting the queen and the c7 pawn.
+Nf6 :: They attack your queen.
+Qd1 :: Go home. The knights and the bishop take it from here.
+= About even. You only lost a little time. Play d3 and Nf3, then castle.
+
+@ stafford | Stafford Gambit | b*B | Give up a pawn, set five traps at once
+about: Your answer to 1.e4 with 2.Nf3. You give a pawn, and in return nearly every natural move White makes loses the queen or gets them mated.
+plan: Bishop to c5, knight to g4, queen to h4 or d6. Everything points at f2 and h2. Ask yourself on every move whether Nxe4 or Bxf2+ works.
+honest: This is an objectively bad opening. Against someone who knows it you are just a pawn down. At low ratings very few people know it.
+
+> main | The queen trap | 3
+e4 :: The most popular first move there is.
+e5 :: Meet them in the center.
+Nf3 :: They attack your pawn.
+Nf6 :: Don't protect it. Attack theirs.
+Nxe5 :: They grab the pawn.
+Nc6 :: The gambit. Offer to trade knights.
+Nxc6 :: Almost everyone takes.
+dxc6 :: Take back toward the center so your bishop and queen open up. That is the whole point.
+d3 :: They protect e4. Solid and natural.
+Bc5 :: Aim at f2.
+Bg5 :: They pin your knight. The most natural move on the board, and it loses.
+Nxe4 :: Leave your queen hanging. If they take it, you mate.
+Bxd8 :: They take the queen.
+Bxf2+ :: Check. The king has only one square.
+Ke2 :: Forced.
+Bg4# :: Checkmate with two bishops and a knight.
+= Checkmate, and you gave up your queen to do it.
+
+> dxe4 | They take the knight instead | 2
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6 Nxc6 dxc6 d3 Bc5 Bg5 Nxe4
+dxe4 :: They saw the mate, but now the d-file is open.
+Bxf2+ :: Drag the king away from their queen.
+Kxf2 :: They take. The queen on d1 has lost its protector.
+Qxd1 :: Take the queen.
+= You won a queen for two pieces. Trade everything and win.
+
+> e5 | They push e5 at your knight | 3
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6 Nxc6 dxc6
+e5 :: They chase the knight.
+Ne4 :: Jump forward, not back.
+d3 :: They kick it again. This is the losing move.
+Bc5 :: Ignore the attack on your knight. You threaten f2.
+dxe4 :: They take it.
+Bxf2+ :: Same trick as before.
+Ke2 :: If the king takes the bishop, their queen on d1 falls right away.
+Bg4+ :: Another check.
+Kxf2 :: Now they have to take.
+Qxd1 :: And the queen is yours.
+= The same idea wins the queen again. Whenever the d-file is open and their king guards the queen, look for Bxf2+.
+
+> d4 | They push e5 and protect it with d4 | 2
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6 Nxc6 dxc6 e5 Ne4
+d4 :: A better try, but it leaves the diagonal to their king weak.
+Qh4 :: Threaten mate on f2.
+g3 :: They attack your queen and think it's over.
+Nxg3 :: Take it. The f-pawn has to choose.
+fxg3 :: They take back.
+Qe4+ :: Fork the king and the corner rook.
+Be2 :: They block.
+Qxh1+ :: Take the rook with check.
+= You are up a rook for a knight, and their king is stuck in the middle.
+
+> be2 | They play the careful Be2 | 2
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6 Nxc6 dxc6 d3 Bc5
+Be2 :: A much better move. Keep building.
+h5 :: Get ready for Ng4. If they ever take it, your rook joins in.
+O-O :: They castle straight into it.
+Ng4 :: Aim at h2 and f2.
+h3 :: They kick the knight. Don't move it.
+Qd6 :: Threaten mate on h2.
+hxg4 :: They take the knight.
+hxg4 :: The h-file is open. Mate on h2 is coming.
+= The threat is Qh2 mate, with the rook behind it. They can only delay it. Mate is forced from here.
+
+> nc3 | They develop with Nc3 | 3
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6 Nxc6 dxc6
+Nc3 :: Another natural reply.
+Bc5 :: Aim at f2 as always.
+Bc4 :: They develop and get ready to castle.
+Ng4 :: Now two pieces hit f2.
+O-O :: They castle to protect it.
+Qh4 :: Threaten mate on h2.
+h3 :: The only sensible defense.
+Nxf2 :: Crash through. You hit their queen, and h3 is falling too.
+= A winning attack. If the rook takes your knight, take back with your queen. Bring the c8 bishop in next.
+
+> decline | They don't take your pawn | 3
+after: e4 e5 Nf3 Nf6
+Nc3 :: They protect e4 and skip the pawn. No gambit today.
+Nc6 :: Just develop. Your own pawn needs protecting now.
+Bb5 :: They put pressure on your knight.
+Bb4 :: Do the same back to them.
+O-O :: They castle.
+O-O :: So do you.
+= A completely equal game, and you didn't have to risk anything. Play d6 and bring out the last bishop.
+
+> bc4 | They play Bc4 and aim at f7 | 2
+after: e4 e5 Nf3 Nf6
+Bc4 :: They ignore the attack on e4.
+Nxe4 :: Take the free pawn.
+Nxe5 :: They take one back and hit f7.
+d5 :: Block the bishop and gain time.
+Bb3 :: They back off.
+Qg5 :: Attack the loose knight and the g2 pawn at the same time.
+= They can't save both. If the knight takes f7, take on g2 and hit the corner rook.
+
+> retreat | They back out of the trade | 2
+after: e4 e5 Nf3 Nf6 Nxe5 Nc6
+Nf3 :: They decline the trade and go back.
+Nxe4 :: You get your pawn back.
+d3 :: They kick the knight.
+Nf6 :: Step back. Everything is equal.
+d4 :: They grab some space.
+d5 :: Take your share of the center.
+= Dead equal, and you didn't have to risk anything. Bishop to d6 and castle.
+
+@ englund | Englund Gambit | b*Q | Beat 1.d4 with a checkmate on move 8
+about: Your answer to 1.d4. You give up a pawn, and if White tries to keep it with natural moves they get mated on c1.
+plan: Get the queen to e7, then b4 with check. If the trap isn't there, win back the e5 pawn and develop as usual.
+honest: This is an objectively bad opening, worse than the Stafford. White is clearly better if they know one move, which is Nc3 on move 6. People who play 1.d4 at low ratings almost never know it.
+
+> main | Mate on move 8 | 3
+d4 :: The other big first move.
+e5 :: Offer the pawn. Most people can't resist.
+dxe5 :: They take.
+Nc6 :: Attack the pawn.
+Nf3 :: They protect it.
+Qe7 :: Attack it again.
+Bf4 :: They protect it again. It looks solid, but b2 has just lost its guard.
+Qb4+ :: Check, and you also attack the bishop on f4 and the pawn on b2.
+Bd2 :: They block and save the bishop.
+Qxb2 :: Take the pawn. The rook in the corner is next.
+Bc3 :: They think they have trapped your queen. This is the losing move.
+Bb4 :: Pin the bishop to the king.
+Qd2 :: They protect it.
+Bxc3 :: Take it.
+Qxc3 :: They take back with the queen.
+Qc1# :: Checkmate on the back row.
+= Checkmate in eight moves, with their queen and rook watching it happen.
+
+> nxc3 | They take with the knight | 2
+after: d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3 Bb4 Qd2 Bxc3
+Nxc3 :: They avoid the mate, but the corner rook has no protection.
+Qxa1+ :: Take the rook with check.
+Nd1 :: They block.
+Qxa2 :: Take another pawn and get the queen out.
+= You are a rook and a pawn up. Bring out the rest of your pieces and trade queens if you can.
+
+> nc3 | They know the right move | 1
+after: d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2
+Nc3 :: The best move. No mate this time.
+Bb4 :: Pin the knight and keep making threats.
+Rb1 :: They attack your queen.
+Qa3 :: Get out before it's trapped.
+Rb3 :: They chase it again.
+Qa5 :: Safe, and still eyeing the pinned knight.
+= They are clearly better here, so be ready to work. Develop with Nge7 and castle fast. This is the price of the trap.
+
+> d5 | They push past with d5 | 3
+after: d4 e5
+d5 :: Very common from beginners. It leaves f2 weak.
+Bc5 :: The bishop gets a perfect diagonal to f2.
+e4 :: They build a big center and forget about their king.
+Qh4 :: Attack f2 and e4 at once. It's your own Scholar's Mate.
+Nc3 :: They protect the e4 pawn and miss the bigger threat.
+Qxf2# :: Checkmate in four moves.
+= If they play g3 to hit your queen, take on e4 with check and win the corner rook. If they stop both threats, just develop with Nf6.
+
+> qd5 | They protect with Qd5 | 2
+after: d4 e5 dxe5 Nc6 Nf3 Qe7
+Qd5 :: They hold the pawn with the queen.
+f6 :: Offer to open the game while their queen is exposed.
+exf6 :: They take.
+Nxf6 :: Develop with an attack on the queen.
+Qb3 :: It runs.
+d5 :: Take the center. Your pieces all come out with tempo.
+= You are a pawn down but ahead in development. Castle long and use the open e-file.
+
+> e4 | They play e4 and leave d4 | 2
+after: d4 e5
+e4 :: They ignore the threat to d4.
+exd4 :: Take it.
+Qxd4 :: They take back, but the queen is out too early.
+Nc6 :: Attack the queen and develop for free.
+Qe3 :: It steps back.
+Nf6 :: Develop and attack e4.
+Nc3 :: They protect it.
+Bb4 :: Pin the protector.
+= A good game for you with no pawn missing. Castle and put a rook on e8 to win e4.
+
+> nf3 | They ignore the pawn | 2
+after: d4 e5
+Nf3 :: They develop and leave your pawn alone.
+e4 :: Kick the knight.
+Nfd2 :: It has to go backward.
+d5 :: Protect your pawn. You have more space already.
+e3 :: They play it safe.
+Nf6 :: Develop. Castling is close.
+= You got a great center for free. Finish developing and attack on the kingside.
+
+@ punish | Punish Scholar's Mate | bP | Never lose in four moves again, and win their queen for trying
+about: Your answer when White brings the queen out on move 2. You block the mate, then every one of your moves attacks something.
+plan: Don't panic and don't chase the queen with pawns only. Develop a piece that attacks it, every time you can. Each queen move is a free move for you.
+honest: This is simply good chess and works at any level.
+
+> main | They get greedy | 3
+e4 :: The normal start.
+e5 :: Take your share of the center.
+Qh5 :: Here we go. They attack e5.
+Nc6 :: Protect the pawn. Never play g6 here, it loses a rook.
+Bc4 :: Now they threaten mate on f7.
+g6 :: Block the queen and attack it.
+Qf3 :: They threaten mate again.
+Nf6 :: Block it and develop.
+Qb3 :: They aim at f7 a third time.
+Nd4 :: Attack the queen and ignore f7.
+Bxf7+ :: They grab the pawn with check.
+Ke7 :: Step up. The queen is attacked, and so is the bishop now.
+Qc4 :: They keep the queen near the bishop.
+b5 :: Attack the queen again. It can't protect the bishop for long.
+= The bishop on f7 or the c2 pawn is about to fall. If they check with Qc5+, just take the bishop with your king.
+
+> qf3 | They start with Bc4 and Qf3 | 2
+after: e4 e5
+Bc4 :: The slower version of the same mate.
+Nf6 :: Develop. This already gets in the way of the attack on f7.
+Qf3 :: They still hope.
+Nc6 :: Get ready for Nd4, hitting the queen and c2.
+Ne2 :: They cover d4.
+Bc5 :: Develop your bishop to its best square.
+= You have three pieces out. Castle, play d6, and enjoy the better position.
+
+> ne2 | They calm down | 2
+after: e4 e5 Qh5 Nc6 Bc4 g6 Qf3 Nf6
+Ne2 :: They stop attacking and develop.
+Bg7 :: Fill the hole you made with g6.
+d3 :: They open their bishop.
+d6 :: Protect e5 and open yours.
+Nbc3 :: Normal development.
+Na5 :: Hunt down their best piece, the bishop that was aiming at f7.
+= You are very comfortable. Trade that bishop, castle, and the attack is over.
+
+> qxe5 | They forget to bring the bishop | 1
+after: e4 e5 Qh5 Nc6
+Nf3 :: They develop instead of threatening mate.
+Nf6 :: Hit the queen right away.
+Qg5 :: It runs, still hoping.
+Nxe4 :: Take the center pawn and hit the queen again.
+= You are a pawn up. If they trade queens, take back with your king and enjoy the extra pawn.
+
+@ shilling | Blackburne Shilling Trap | bN | One greedy pawn grab and White gets mated
+about: Your answer to the Italian, when White plays Bc4 on move 3. You offer the e5 pawn, and if White takes it with the knight they are lost.
+plan: If they don't bite, trade the knights, play Nf6 and d6, and castle. You have lost nothing much.
+honest: It only works if they take the pawn. If they take your knight on d4 instead you are slightly worse, but fine.
+
+> main | They take the pawn | 3
+e4 :: The usual start.
+e5 :: Meet it.
+Nf3 :: They attack your pawn.
+Nc6 :: Protect it.
+Bc4 :: The Italian, the most common setup at beginner level.
+Nd4 :: The bait. The e5 pawn looks free.
+Nxe5 :: They take it and also threaten f7.
+Qg5 :: Attack the knight and the g2 pawn at once.
+Nxf7 :: They fork your queen and rook and think they are winning.
+Qxg2 :: Ignore the fork. The corner rook is hanging.
+Rf1 :: They save it.
+Qxe4+ :: Check.
+Be2 :: The only block that isn't worse.
+Nf3# :: Smothered mate. The bishop is pinned and can't take.
+= Checkmate in seven moves. The king is buried by its own pieces.
+
+> bxf7 | They take with the bishop | 2
+after: e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5
+Bxf7+ :: The best try for them.
+Kd8 :: Step aside. Their knight and g2 are still hanging.
+O-O :: They castle.
+Qxe5 :: Take the knight.
+Bxg8 :: They grab one back.
+Rxg8 :: Take the bishop.
+= You are a piece up for two pawns. Your king is a bit exposed, so trade queens when you can.
+
+> takes | They take your knight | 3
+after: e4 e5 Nf3 Nc6 Bc4 Nd4
+Nxd4 :: The sensible answer. No trap today.
+exd4 :: Take back.
+O-O :: They castle.
+Nf6 :: Develop and attack e4.
+Re1 :: They protect it.
+d6 :: Stop e5 and open your bishop.
+= White is a little better, but it's a normal game. Bishop to e7, castle, and play on.
+
+> quiet | They leave everything alone | 2
+after: e4 e5 Nf3 Nc6 Bc4 Nd4
+O-O :: They castle and don't take anything.
+Nxf3+ :: Trade. Otherwise your e5 pawn really is hanging.
+Qxf3 :: They take back and eye f7.
+Nf6 :: Develop and block it.
+d3 :: They open the bishop.
+d6 :: Protect e5. Everything is covered.
+= A level game. Bring the bishop to e7 and castle.

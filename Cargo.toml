@@ -1,0 +1,55 @@
+[package]
+name = "chess-practice"
+version = "0.1.0"
+edition = "2021"
+authors = ["xfelinnee"]
+repository = "https://github.com/xfelinnee/Chess-Practice-Rust"
+publish = false
+description = "Offline chess trainer: rated bots, a coach that explains mistakes, openings and puzzles"
+default-run = "chess-practice"
+
+[lib]
+name = "chesscore"
+path = "src/lib.rs"
+
+[[bin]]
+name = "chess-practice"
+path = "src/main.rs"
+
+# Developer tool: puzzle import, bot matches, engine checks.
+[[bin]]
+name = "devtool"
+path = "src/bin/devtool.rs"
+required-features = ["devtools"]
+
+[features]
+devtools = ["dep:ruzstd"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+resvg = { version = "0.51", default-features = false }
+ruzstd = { version = "0.9.1", optional = true }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Media_Audio", "Win32_Foundation"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+# Quick to compile, still fast enough to run the engine.
+[profile.fast]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+
+[profile.dev]
+opt-level = 1

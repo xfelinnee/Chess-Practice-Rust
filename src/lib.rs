@@ -1,0 +1,11 @@
+pub mod board;
+pub mod bots;
+pub mod coach;
+pub mod eval;
+pub mod game;
+pub mod openings;
+pub mod profile;
+pub mod puzzles;
+pub mod repertoire;
+pub mod search;
+pub mod service;
